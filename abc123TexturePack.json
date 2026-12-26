@@ -1,0 +1,547 @@
+{
+  "replacement_rules": [
+    {
+      "type": "group",
+      "name": "Rivals - SFX (Combat)",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Remove - Hit SFX",
+          "replace_ids": [
+            16537337310,
+            16537449730
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Remove - Hitmarker SFX",
+          "replace_ids": [
+            13110130082
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Change - Headshot Sparkle",
+          "replace_ids": [
+            15109829804
+          ],
+          "mode": "id",
+          "enabled": true,
+          "with_id": 109303978243933
+        },
+        {
+          "name": "Change - Kill Combo 1 SFX",
+          "replace_ids": [
+            16530229616
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/combo1.ogg"
+        },
+        {
+          "name": "Change - Kill Combo 2 SFX",
+          "replace_ids": [
+            16530229541
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/combo2.ogg"
+        },
+        {
+          "name": "Change - Kill Combo 3 SFX",
+          "replace_ids": [
+            16530229695
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/combo3.ogg"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rivals - SFX (Movement)",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Remove - Double Jump SFX",
+          "replace_ids": [
+            16770456156,
+            16492958314
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Remove - Slide SFX",
+          "replace_ids": [
+            16737738420
+          ],
+          "mode": "id",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rivals - SFX (Match)",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Remove - Map Chosen SFX",
+          "replace_ids": [
+            103035811146294
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Remove - Countdown SFX",
+          "replace_ids": [
+            17826470563
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Remove - Sudden Death SFX",
+          "replace_ids": [
+            17467242617
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Remove - Round Win SFX",
+          "replace_ids": [
+            16810041280
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Remove - Round Loss SFX",
+          "replace_ids": [
+            16810321565
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Remove - Match Win SFX",
+          "replace_ids": [
+            18221725850,
+            18239670056,
+            18221726246
+          ],
+          "mode": "id",
+          "enabled": true
+        },
+        {
+          "name": "Remove - Match Lose SFX",
+          "replace_ids": [
+            18239670367
+          ],
+          "mode": "id",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rivals - SFX (UI & Ambience)",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Change - Click SFX",
+          "replace_ids": [
+            177266782
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/click.mp3"
+        },
+        {
+          "name": "Change - Rank Promote SFX",
+          "replace_ids": [
+            138975587469438
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/promoteRank.mp3"
+        },
+        {
+          "name": "Change - Rank Demote SFX",
+          "replace_ids": [
+            91547731028928
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/demoteRank.mp3"
+        },
+        {
+          "name": "Remove - Ambience",
+          "replace_ids": [
+            17813065011,
+            17813065464,
+            12099785239
+          ],
+          "mode": "id",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rivals - Icons",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Change - Level Icon",
+          "replace_ids": [
+            81461991645938
+          ],
+          "mode": "id",
+          "enabled": true,
+          "with_id": 16834713626
+        },
+        {
+          "name": "Change - Win Streak Icon",
+          "replace_ids": [
+            17175092502,
+            17094014569
+          ],
+          "mode": "id",
+          "enabled": true,
+          "with_id": 18404346057
+        },
+        {
+          "name": "Change - Eliminations Icon",
+          "replace_ids": [
+            16802957270
+          ],
+          "mode": "id",
+          "enabled": true,
+          "with_id": 130413597135596
+        },
+        {
+          "name": "Change - Nemesis Icon",
+          "replace_ids": [
+            116941545385923
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/Nemesis.png"
+        },
+        {
+          "name": "Change - Arch Nemesis Icon",
+          "replace_ids": [
+            133793956251748
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/archNemesis.png"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rivals - Rank Icons",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Rank - Bronze to F",
+          "replace_ids": [
+            106623367501544,
+            131795064007344,
+            73543520622815
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/bronze.png"
+        },
+        {
+          "name": "Rank - Silver1 to D-",
+          "replace_ids": [
+            80716950169934
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/silver1.png"
+        },
+        {
+          "name": "Rank - Silver2 to D",
+          "replace_ids": [
+            136100661820261
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/silver2.png"
+        },
+        {
+          "name": "Rank - Silver3 to D+",
+          "replace_ids": [
+            107898816876115
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/silver3.png"
+        },
+        {
+          "name": "Rank - Gold1 to C-",
+          "replace_ids": [
+            134520747948636
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/gold1.png"
+        },
+        {
+          "name": "Rank - Gold2 to C",
+          "replace_ids": [
+            114166096331502
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/gold2.png"
+        },
+        {
+          "name": "Rank - Gold3 to C+",
+          "replace_ids": [
+            90039594400813
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/gold3.png"
+        },
+        {
+          "name": "Rank - Platina1 to B-",
+          "replace_ids": [
+            133903971285645
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/platina1.png"
+        },
+        {
+          "name": "Rank - Platina2 to B",
+          "replace_ids": [
+            82834564754747
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/platina2.png"
+        },
+        {
+          "name": "Rank - Platina3 to B+",
+          "replace_ids": [
+            73345783863790
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/platina3.png"
+        },
+        {
+          "name": "Rank - Diamond1 to A-",
+          "replace_ids": [
+            113997689031026
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/diamond1.png"
+        },
+        {
+          "name": "Rank - Diamond2 to A",
+          "replace_ids": [
+            88059506918419
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/diamond2.png"
+        },
+        {
+          "name": "Rank - Diamond3 to A+",
+          "replace_ids": [
+            112183171942172
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/diamond3.png"
+        },
+        {
+          "name": "Rank - Onyx1 to S",
+          "replace_ids": [
+            104871954739030
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/onyx1.png"
+        },
+        {
+          "name": "Rank - Onyx2 to SS",
+          "replace_ids": [
+            109012386782238
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/onyx2.png"
+        },
+        {
+          "name": "Rank - Onyx3 to U",
+          "replace_ids": [
+            127982903682334
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/onyx3.png"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rivals - Skybox",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Skybox - ft",
+          "replace_ids": [
+            14147882761,
+            12261809766,
+            135908632589654,
+            84214501374682,
+            10196550367,
+            2108482231
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/sky512_ft.tex"
+        },
+        {
+          "name": "Skybox - bk",
+          "replace_ids": [
+            2108482005,
+            14147881792,
+            10196550937
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/sky512_bk.tex"
+        },
+        {
+          "name": "Skybox - lf",
+          "replace_ids": [
+            14147883091,
+            2108482395,
+            10196550128
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/sky512_lf.tex"
+        },
+        {
+          "name": "Skybox - rt",
+          "replace_ids": [
+            14147882405,
+            2108482542,
+            10196549902
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/sky512_rt.tex"
+        },
+        {
+          "name": "Skybox - up",
+          "replace_ids": [
+            14147881297,
+            72960281658487,
+            92138082970751,
+            2108482676,
+            10196567794,
+            12261813678
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/sky512_up.tex"
+        },
+        {
+          "name": "Skybox - dn",
+          "replace_ids": [
+            2108545280,
+            10196550667,
+            14147882149,
+            103020541883227,
+            89972436184102,
+            12261813110
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/sky512_dn.tex"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rivals - Map & Visual",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Change - Arena Floor",
+          "replace_ids": [
+            7658055825
+          ],
+          "mode": "id",
+          "enabled": true,
+          "with_id": 6372755229
+        },
+        {
+          "name": "Remove - Little Pattern",
+          "replace_ids": [
+            136887158756561
+          ],
+          "mode": "id",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "Rivals - Font & Onyx",
+      "expanded": true,
+      "children": [
+        {
+          "name": "Change - Font",
+          "replace_ids": [
+            12187323909,
+            12187320363,
+            12187354260,
+            12187342816,
+            12187280273,
+            12187303601,
+            12187262242,
+            12187288714,
+            12187341500,
+            12187271237,
+            12187341020
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/changeFont.ttf"
+        },
+        {
+          "name": "Remove - Onyx",
+          "replace_ids": [
+            127338559130032,
+            16294586406,
+            75156669118637,
+            93477262732302
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/YukiLumiy/TexturePack-for-Fleasion/main/removeOnyx.ttf"
+        }
+      ]
+    }
+  ]
+}
